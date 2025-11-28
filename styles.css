@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {padding: 20px;}
+
+main .container {
+    border: 1px solid #000;
+    max-width: 600px;
+    margin: 200px auto;
+    padding: 20px;
+}
+
+.container .main-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+button {
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
